@@ -1,0 +1,12 @@
+# Project Constraints and Risks
+
+The key to any successful project is hidden within effective project management. A core attribute of that is the identification and recognition of project constraints and risks, then developing appropriate mitigation strategies to ensure smoother project progression.
+
+By understanding Key project constraints a project manager is able to ensure all available resources are utilised in an effective manor and to that regard, the following constraints have been identified.
+
+The first major constraint is the **project timeline**. From completion of technical specifications until project delivery there are 22 days, of which 6 days are non-working, leaving an available 16 working days to complete the project.
+
+The next major constraint is **staff availability**. We currently have **3 active team members** who have agreed to be available for this project 1.25 hours a day, for each working day for a total work hour budget of **60 hours** (16 x 1.25 x 3). Which can be extended if required to include weekend work up to a maximum of 7.5 hours per staff member. Leaving a total hour breakdown of **82.5hours** including overtime.
+
+The third major constraint is that the project must be delivered using the **Unity game engine**.
+
