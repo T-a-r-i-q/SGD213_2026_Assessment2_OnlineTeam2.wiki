@@ -25,7 +25,7 @@ In the spirit of mario this project has been aptly named **"Project Brickbreaker
 </p>
 
 The following is a list of currently active team members.
-# Sunbreak Interactive.
+# Sunbreak Interactive Team.
 
 1. Logan Bunk ID: (**INSERT**)
 2. Gareth Cheetham (**INSERT**)
