@@ -1,4 +1,3 @@
-# **SGD213 Technical specifications document**
 # Welcome to **PROJECT BRICKBREAKER!**
 
 This wiki aims to deliver a technical specification document on behalf of **Sunbreak Interactive**,  in response to the following client request.
