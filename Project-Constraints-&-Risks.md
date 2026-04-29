@@ -24,7 +24,7 @@ Below are the identified areas of risk related to implementing this technical sp
 
 _**(Example format for each case, I wouldn't worry about mitigation strategies for anything below medium risk)**_
 
-**Scope Creep:** Has the potential to cause significant delay to the delivery of the clients request and is a regularly occurring issue in the game development field. As such it has been categorised as follows.
+**Scope Creep:** Has the potential to cause significant delay to the on-time delivery of the clients request and is a regularly occurring issue in the game development field. As such it has been categorised as follows.
 
 **Likelihood:** Likely
 
