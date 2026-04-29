@@ -22,13 +22,15 @@ Risks identified with a medium or higher level of project impact should employ m
 
 Below are the identified areas of risk related to implementing this technical specification document.
 
-Scope Creep: Has the potential to cause significant delay to the delivery of the clients request and is a regularly occurring issue in the game development field. As such it has been categorised as follows.
+_**(Example format for each case, I wouldn't worry about mitigation strategies for anything below medium risk)**_
 
-Likelihood: Likely
+**Scope Creep:** Has the potential to cause significant delay to the delivery of the clients request and is a regularly occurring issue in the game development field. As such it has been categorised as follows.
 
-Severity: Significant
+**Likelihood:** Likely
 
-Overall assessment: Medium - High
+**Severity:** Significant
 
-Mitigation Strategy: 
+**Overall assessment:** Medium - High
+
+**Mitigation Strategy:** Develop clear success criteria with the client and clearly establish features that must be included, should be included, could be included and won't be included. Clearly prioritising work that must completed in order for the client to accept the delivered product.
 
