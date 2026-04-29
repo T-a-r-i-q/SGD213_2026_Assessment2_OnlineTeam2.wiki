@@ -18,4 +18,17 @@ In order to effectively discuss risks and there impacts, a risk assessment matri
 
 <img width="981" height="575" alt="image" src="https://github.com/user-attachments/assets/c1eeb4e8-104f-4403-a25f-5d918091425b" />
 
+Risks identified with a medium or higher level of project impact should employ mitigation strategies.
+
+Below are the identified areas of risk related to implementing this technical specification document.
+
+Scope Creep: Has the potential to cause significant delay to the delivery of the clients request and is a regularly occurring issue in the game development field. As such it has been categorised as follows.
+
+Likelihood: Likely
+
+Severity: Significant
+
+Overall assessment: Medium - High
+
+Mitigation Strategy: 
 
