@@ -14,4 +14,8 @@ The third major constraint is that the project must be delivered using the **Uni
 
 ## Project Risks
 
+In order to effectively discuss risks and there impacts, a risk assessment matrix should be employed.
+
+<img width="981" height="575" alt="image" src="https://github.com/user-attachments/assets/c1eeb4e8-104f-4403-a25f-5d918091425b" />
+
 
