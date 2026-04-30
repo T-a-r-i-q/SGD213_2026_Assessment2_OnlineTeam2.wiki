@@ -28,7 +28,7 @@ The following is a list of currently active team members.
 # Sunbreak Interactive Team.
 
 1. Logan Bunk ID: 1195522
-2. Gareth Cheetham (**INSERT**)
+2. Gareth Cheetham 1163996
 3. Tariq Al-Said ID: 1178858
 
 <p align="center">
