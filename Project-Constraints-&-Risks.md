@@ -34,3 +34,26 @@ _**(Example format for each case, I wouldn't worry about mitigation strategies f
 
 **Mitigation Strategy:** Develop clear success criteria with the client and clearly establish features that must be included, should be included, could be included and won't be included. Clearly prioritising work that must completed in order for the client to accept the delivered product.
 
+
+
+**Data Corruption:** Has the potential to cause severe delays by destroying any current progress on the project however is a very unlikely event. As such it has been categorised as follows.
+
+**Likelihood:** Very Unlikely
+
+**Severity:** Severe
+
+**Overall assessment:** Medium
+
+**Mitigation Strategy:** By regularly pushing any changes to GitHub, where they can be saved and not leaving any progress unsaved, will make any risk of data corruption or deletion will be negligible.
+
+
+
+
+**Multiple pushes at once:** In the scenario where multiple people are working on the project at the same time, multiple commits could likely be made which could conflict however the damage from this would only be minor and easily fixable.
+
+**Likelihood:** Likely
+
+**Severity:** Minor
+
+**Overall assessment:** Low-Med
+
