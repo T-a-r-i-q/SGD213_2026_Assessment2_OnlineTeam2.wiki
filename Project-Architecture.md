@@ -15,10 +15,12 @@ C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tut
 Below is a series of Unified Modeling Language (UML) diagrams. These describe both the composition of the classes that are intended to be used in the project architecture, as well as the Components that will be created for the core features and functionality of this project.
 
 
-Class Diagram
+## Class Diagram
+
 <img width="771" height="420" alt="SGD213 Task 2 UML" src="https://github.com/user-attachments/assets/4f7b0326-c288-4dd8-ba3f-fcaa4350f929" />
 
-Unified Modeling Language (UML) Component Diagram
+## Component Diagram
+
 <img width="622" height="492" alt="SGD213 Task 2 Component Diagram" src="https://github.com/user-attachments/assets/eabf3117-d76e-4cf8-9604-875a735dd157" />
 
 
