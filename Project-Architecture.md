@@ -17,11 +17,11 @@ Below is a series of Unified Modeling Language (UML) diagrams. These describe bo
 
 ## Class Diagram
 
-<img width="771" height="420" alt="SGD213 Task 2 UML" src="https://github.com/user-attachments/assets/4f7b0326-c288-4dd8-ba3f-fcaa4350f929" />
+<img width="807" height="456" alt="SGD213 Task 2 UML" src="https://github.com/user-attachments/assets/c8ea8dcd-c6f1-4e54-9af9-5a3c9114b757" />
 
 ## Component Diagram
 
-<img width="622" height="492" alt="SGD213 Task 2 Component Diagram" src="https://github.com/user-attachments/assets/eabf3117-d76e-4cf8-9604-875a735dd157" />
+<img width="657" height="527" alt="SGD213 Task 2 Component Diagram" src="https://github.com/user-attachments/assets/9ccd20fc-5a48-4e1f-978d-727b95a6999d" />
 
 
 
