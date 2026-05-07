@@ -14,7 +14,7 @@ C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tut
 
 # Components
 
-Similarly to Inheritance, component architecture is a way of structuring game objects to build complexity for a game. However, instead of creating complexity by building upon an existing class, component architecture breaks large complex code structures into self-contained bits that can be slotted into game objects as needed. This decouples functions from a bigger code-structure, meaning that it is possible to change functionality quickly and as easily as drag-and-dropping components onto game objects. 
+Similarly to Inheritance, component architecture is a way of structuring game objects to build complexity for a game. However, instead of creating complexity by building upon an existing class, component architecture breaks large complex code structures into self-contained bits that can be slotted into game objects as needed. This decouples functions from a bigger code-structure, meaning that it is possible to change functionality quickly and as easily as drag-and-dropping components onto game objects. However, the abstraction of data and bahaviours can very quickly lead to increased complexity within a project, and requires clear documentation, naming conventions and communication.
 
 This project will be implanting component architecture as a way of assisting in a modular design approach. This is as per the request of the client and their wishes to have a game environment built around prefabs that can be quickly implemented to create multiple levels.
 
