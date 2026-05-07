@@ -73,13 +73,15 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 --
 
-**new risk:** 
+**Unity Version Incompatibility:** 
 
-**Likelihood:** 
+**Likelihood:** Moderate
 
-**Severity:** 
+**Severity:** Significant
 
-**Overall assessment:** 
+**Overall assessment:** Medium risk
+
+**Mitigation Strategy:** Decide on unity version before production begins and ensure compliance.
 
 --
 
