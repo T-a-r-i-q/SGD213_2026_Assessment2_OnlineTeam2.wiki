@@ -85,13 +85,15 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 --
 
-**new risk:** 
+**Inter-Team Communication Difficulties:** Tasks that require input from multiple group members or authorisation to begin additional feature work may be delayed if timely communication is not maintained. In addition, information about the project may become scattered and/or lost without a central source of data.
 
-**Likelihood:** 
+**Likelihood:** Almost certain
 
-**Severity:** 
+**Severity:** Major - Severe
 
-**Overall assessment:** 
+**Overall assessment:** Extreme Risk
+
+**Mitigation Strategy:** Implement a standard means of communication (discord) and ensure information is readily accessible and archived in a central location. Implementation of weekly meetings will also alleviate communication issues.
 
 --
 
