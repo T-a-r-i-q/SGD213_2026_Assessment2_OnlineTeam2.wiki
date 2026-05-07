@@ -11,7 +11,7 @@ In this project, Inheritance may be implemented, due to its limited scope. Howev
 
 C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tutlane.com/tutorial/csharp/csharp-inheritance
 
-#UML Diagrams
+# UML Diagrams
 
 Unified Modeling Language (UML) Class Diagram
 <img width="771" height="420" alt="SGD213 Task 2 UML" src="https://github.com/user-attachments/assets/4f7b0326-c288-4dd8-ba3f-fcaa4350f929" />
