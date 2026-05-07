@@ -58,15 +58,17 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Low-Med
 
+**Mitigation Strategy:** Develop a shared resource location with useful learning materials, allowing for shared understanding of how to approach particular problems in unity. 
+
 --
 
-**new risk:** 
+**Team unity inexperience:** The development team is new to unity which may lead to implementation tasks taking longer than anticipated. In addition, some tasks may also require development of skills in order to achieve successful outcomes.
 
-**Likelihood:** 
+**Likelihood:** Almost certain
 
-**Severity:** 
+**Severity:** minor - significant
 
-**Overall assessment:** 
+**Overall assessment:** high - very high
 
 --
 
