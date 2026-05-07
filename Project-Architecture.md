@@ -7,9 +7,17 @@ UML diagrams of proposed solutions (at least 2 different diagrams) UML + Game Fl
 # **Inheritance**
 
 Inheritance is an idea used in Object-Oriented Programming (OOP) that allows a new class (a **subclass** or **child**) to take on the properties of a pre-existing class (a **base class** or **parent**). It is a powerful concept that allows code to be re-used, rather than rewritten repeatedly, and is the main idea behind OOP principles. The problem Inheritance faces, however, is that it is inherently (ha!) inflexible. It relies on programmers being able to accurately know beforehand what pieces need to be on an object, meaning that if an object needs to change its properties or capabilities on the fly, it may be prohibited by its parent class.
+
 In this project, Inheritance may be implemented, due to its limited scope. However, due to the client requesting modular building and the emphasis on this project being a jumping-off point, (suggesting the need for scalability) we will not be implementing inheritance in our core design architecture.
 
 C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tutlane.com/tutorial/csharp/csharp-inheritance
+
+# Components
+
+Similarly to Inheritance, component architecture is a way of structuring game objects to build complexity for a game. However, instead of creating complexity by building upon an existing class, component architecture breaks large complex code structures into self-contained bits that can be slotted into game objects as needed. This decouples functions from a bigger code-structure, meaning that it is possible to change functionality quickly and as easily as drag-and-dropping components onto game objects. 
+
+This project will be implanting component architecture as a way of assisting in a modular design approach. This is as per the request of the client and their wishes to have a game environment built around prefabs that can be quickly implemented to create multiple levels.
+
 
 # UML Diagrams
 Below is a series of Unified Modeling Language (UML) diagrams. These describe both the composition of the classes that are intended to be used in the project architecture, as well as the Components that will be created for the core features and functionality of this project.
