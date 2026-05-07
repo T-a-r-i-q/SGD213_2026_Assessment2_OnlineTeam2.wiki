@@ -50,7 +50,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 --
 
 
-**Multiple pushes at once:** In the scenario where multiple people are working on the project at the same time, multiple commits could likely be made which could conflict however the damage from this would only be minor and easily fixable.
+**Multiple Pushes At Once:** In the scenario where multiple people are working on the project at the same time, multiple commits could likely be made which could conflict however the damage from this would only be minor and easily fixable.
 
 **Likelihood:** Likely
 
@@ -61,7 +61,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 --
 
-**Team unity inexperience:** The development team is new to unity which may lead to implementation tasks taking longer than anticipated. In addition, some tasks may also require development of skills in order to achieve successful outcomes.
+**Team Unity Inexperience:** The development team is new to unity which may lead to implementation tasks taking longer than anticipated. In addition, some tasks may also require development of skills in order to achieve successful outcomes.
 
 **Likelihood:** Almost certain
 
