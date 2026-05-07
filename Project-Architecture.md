@@ -21,7 +21,7 @@ Below is a series of Unified Modeling Language (UML) diagrams. These describe bo
 
 ## Component Diagram
 
-<img width="657" height="527" alt="SGD213 Task 2 Component Diagram" src="https://github.com/user-attachments/assets/9ccd20fc-5a48-4e1f-978d-727b95a6999d" />
+<img width="657" height="527" alt="SGD213 Task 2 Component Diagram" src="https://github.com/user-attachments/assets/e09e9d0e-074b-4324-931e-08651ae57e15" />
 
 
 
