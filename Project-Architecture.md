@@ -12,8 +12,10 @@ In this project, Inheritance may be implemented, due to its limited scope. Howev
 C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tutlane.com/tutorial/csharp/csharp-inheritance
 
 # UML Diagrams
+Below is a series of Unified Modeling Language (UML) diagrams. These describe both the composition of the classes that are intended to be used in the project architecture, as well as the Components that will be created for the core features and functionality of this project.
 
-Unified Modeling Language (UML) Class Diagram
+
+Class Diagram
 <img width="771" height="420" alt="SGD213 Task 2 UML" src="https://github.com/user-attachments/assets/4f7b0326-c288-4dd8-ba3f-fcaa4350f929" />
 
 Unified Modeling Language (UML) Component Diagram
