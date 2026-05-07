@@ -58,7 +58,6 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Low-Med
 
-**Mitigation Strategy:** Develop a shared resource location with useful learning materials, allowing for shared understanding of how to approach particular problems in unity. 
 
 --
 
@@ -69,6 +68,8 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 **Severity:** minor - significant
 
 **Overall assessment:** high - very high
+
+**Mitigation Strategy:** Develop a shared resource location with useful learning materials, allowing for shared understanding of how to approach particular problems in unity. 
 
 --
 
