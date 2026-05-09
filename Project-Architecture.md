@@ -19,7 +19,7 @@ Similarly to Inheritance, component architecture is a way of structuring game ob
 This project will be implanting component architecture as a way of assisting in a modular design approach. This is as per the request of the client and their wishes to have a game environment built around prefabs that can be quickly implemented to create multiple levels.
 
 
-# Interface
+# Interfaces
 An interface acts as a contract that outlines what inheriting classes can do. It serves as a blueprint that defines a set of functions, properties and events which the implementing class must follow, without providing the details. They enable loose coupling, allowing unrelated classes to share common behaviours while implementing them differently. For example, an interface named IDamageable may be used on both your Player class and Enemy class, but may both take damage in different ways. It is also possible for classes to inherit multiple interfaces, allowing objects to combine behaviours in a modular way, promoting polymorphism and flexibility in game systems.
 
 While it is possible to complete this project without the use of Interfaces, they will be used in the project architecture. The flexibility of interfaces lends them to aid in scalability and building on modular complexity, as well as improving code readability and maintainability by segmenting functionality. 
