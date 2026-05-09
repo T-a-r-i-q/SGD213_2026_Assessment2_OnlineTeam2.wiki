@@ -7,3 +7,10 @@
 Inspired by Super Mario, referenced below.
 
 [Super Mario Bros 1](https://www.youtube.com/watch?v=Aw4JccvxU-s) 
+
+[Super Mario Bros 2](https://www.youtube.com/shorts/DwvqCGyo9Aw)
+
+[Super Mario Bros 3](https://www.youtube.com/shorts/36Oaok1VWAA)
+
+## 2D Sidescroller Design
+
