@@ -126,32 +126,58 @@ Arden
 
 Hello Arden,
 My name is Logan Bunk, and I would once again like to thank you for your collaboration on this project. We have created a final summary of the project timeline, and the success criteria.
+
 Project Timeline:
+
 •    Project Brief Received: 16/04/2026
+
 •    First Email Sent:  20/04/2026
+
 •    First Reply Received: 22/04/2026
+
 •    Second Email Sent: 28/04/2026
+
 •    Second Reply Received: 29/04/2026
+
 •    Third Email Sent: 05/05/2026
+
 •    Technical Specification Sent: 10/05/2026
+
 •    Final Handover date: 01/06/2026
+
 Success Criteria:
 We have developed a success criteria based on your previous responses and the original brief, if there is anything we missed or shouldn’t be there, please let us know.
+
 •    2D Platformer
+
 •    Horizontal Camera Tracking
+
 •    Player can move left, right, and jump
+
 •    Includes a Tile-Based drag and drop level builder
+
 •    A Demonstration Level
+
 •    Instant Respawn System that sends you to your last checkpoint
+
 •    One hit death system
+
 •    Enemies that patrol between two points
+
 •    Easily swappable sprites
+
 •    (Optional) Enemies can be killed if the player lands on their head
+
 •    (Optional) Four powerups including
-Extra Life
-Double Jump
-Increased Speed
-Low Gravity
+
+-- Extra Life
+
+-- Double Jump
+
+-- Increased Speed
+
+-- Low Gravity
+
 
 On Behalf of Sunbreak Interactive, we appreciate the opportunity to work on this project and thank you for your quick responses throughout this project. Your clear communication and timely feedback helped ensure that we were able to keep on track and deliver on your expectations. 
 If we have missed anything or have misunderstood anything please don’t hesitate to get in touch.
