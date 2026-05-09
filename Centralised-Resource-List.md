@@ -16,3 +16,7 @@ Inspired by Super Mario, referenced below.
 
 [2D unity design - Brackeys](https://www.youtube.com/watch?v=on9nwbZngyw&list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ)
 
+[2D Movement in Unity - Brackeys](https://www.youtube.com/watch?v=dwcT-Dch0bA&list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ&index=2)
+
+
+
