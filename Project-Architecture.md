@@ -1,9 +1,3 @@
-Should discuss at least 3 potential architecture types including a summary of pros and cons (component, Inheritance, Interface).
-
-A decision on what options we will implement (after client feedback), and why we chose that option/s.
-
-UML diagrams of proposed solutions (at least 2 different diagrams) UML + Game Flow Diagram
-
 The following is a discussion of three potential code architecture techniques that were considered for this projects, their pros and cons, as well as the extent they will or will not be implemented in the development to come. Following this, a high-level outline of the code base will be described through the use of Unified Modeling Language (UML) diagrams.
 
 # **Inheritance**
