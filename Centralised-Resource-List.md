@@ -14,3 +14,5 @@ Inspired by Super Mario, referenced below.
 
 ## 2D Sidescroller Design
 
+[2D unity design - Brackeys](https://www.youtube.com/watch?v=on9nwbZngyw&list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ)
+
