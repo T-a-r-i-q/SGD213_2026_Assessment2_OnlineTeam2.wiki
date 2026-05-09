@@ -4,6 +4,8 @@ A decision on what options we will implement (after client feedback), and why we
 
 UML diagrams of proposed solutions (at least 2 different diagrams) UML + Game Flow Diagram
 
+The following is a discussion of three potential code architecture techniques that were considered for this projects, their pros and cons, as well as the extent they will or will not be implemented in the development to come. Following this, a high-level outline of the code base will be described through the use of Unified Modeling Language (UML) diagrams.
+
 # **Inheritance**
 
 Inheritance is an idea used in Object-Oriented Programming (OOP) that allows a new class (a **subclass** or **child**) to take on the properties of a pre-existing class (a **base class** or **parent**). It is a powerful concept that allows code to be re-used, rather than rewritten repeatedly, and is the main idea behind OOP principles. The problem Inheritance faces, however, is that it is inherently (ha!) inflexible. It relies on programmers being able to accurately know beforehand what pieces need to be on an object, meaning that if an object needs to change its properties or capabilities on the fly, it may be prohibited by its parent class.
@@ -20,7 +22,9 @@ This project will be implanting component architecture as a way of assisting in 
 
 
 # Interfaces
-An interface acts as a contract that outlines what inheriting classes can do. It serves as a blueprint that defines a set of functions, properties and events which the implementing class must follow, without providing the details. They enable loose coupling, allowing unrelated classes to share common behaviours while implementing them differently. For example, an interface named IDamageable may be used on both your Player class and Enemy class, but may both take damage in different ways. It is also possible for classes to inherit multiple interfaces, allowing objects to combine behaviours in a modular way, promoting polymorphism and flexibility in game systems.
+An interface acts as a contract that outlines what implementing classes must do. It serves as a blueprint that defines a set of functions, properties and events which the implementing class must follow, without providing the details. They enable loose coupling, allowing unrelated classes to share common behaviours while implementing them differently. For example, an interface named IDamageable may be used on both your Player class and Enemy class, but may both take damage in different ways. It is also possible for classes to implement multiple interfaces, allowing objects to combine behaviours in a modular way, promoting polymorphism and flexibility in game systems.
+
+These strengths may also bring about pain points. By obfuscating implementation requirements, it is necessary to jump between files when trying to understand code behaviour, reducing code transparency. With the increased complexity by abstraction, it can also be difficult to refactor interfaces with multiple implementations, resulting in dependencies being affected by any changes.
 
 While it is possible to complete this project without the use of Interfaces, they will be used in the project architecture. The flexibility of interfaces lends them to aid in scalability and building on modular complexity, as well as improving code readability and maintainability by segmenting functionality. 
 
