@@ -6,8 +6,6 @@ Inheritance is an idea used in Object-Oriented Programming (OOP) that allows a n
 
 In this project, Inheritance may be implemented, due to its limited scope. However, due to the client requesting modular building and the emphasis on this project being a jumping-off point, (suggesting the need for scalability) we will not be implementing inheritance in our core design architecture.
 
-C# Inheritance with Examples - Tutlane. (n.d.). Www.tutlane.com. https://www.tutlane.com/tutorial/csharp/csharp-inheritance
-
 # Components
 
 Similarly to Inheritance, component architecture is a way of structuring game objects to build complexity for a game. However, instead of creating complexity by building upon an existing class, component architecture breaks large complex code structures into self-contained bits that can be slotted into game objects as needed. This decouples functions from a bigger code-structure, meaning that it is possible to change functionality quickly and as easily as drag-and-dropping components onto game objects. 
@@ -22,7 +20,6 @@ These strengths may also bring about pain points. By obfuscating implementation 
 
 While it is possible to complete this project without the use of Interfaces, they will be used in the project architecture. The flexibility of interfaces lends them to aid in scalability and building on modular complexity, as well as improving code readability and maintainability by segmenting functionality. 
 
-Weinberger, J. (2024, October 21). Learn to Program with C#: Interfaces – Advanced Unity Tutorial. Gamedevhq.com; gamedev:hq. https://gamedevhq.com/c-sharp-interfaces/
 
 # UML Diagrams
 Below is a series of Unified Modeling Language (UML) diagrams. These describe both the composition of the classes that are intended to be used in the project architecture, as well as the Components that will be created for the core features and functionality of this project.
