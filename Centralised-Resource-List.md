@@ -22,3 +22,4 @@ Inspired by Super Mario, referenced below.
 
 [2D Camera in Unity - Brackeys](https://www.youtube.com/watch?v=2jTY11Am0Ig&list=PLPV2KyIb3jR6TFcFuzI2bB7TMNIIBpKMQ&index=4)
 
+[Making a 2D Platformer In Unity 6 - Episode 1 (Full Course) - Unity Unlocked] (https://www.youtube.com/watch?v=lIZnIFqai2I) 
