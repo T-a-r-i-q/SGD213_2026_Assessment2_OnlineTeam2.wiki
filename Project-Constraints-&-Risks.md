@@ -30,7 +30,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Medium - High
 
-**Mitigation Strategy:** Develop clear success criteria with the client and clearly establish features that must be included, should be included, could be included and won't be included. Clearly prioritising work that must completed in order for the client to accept the delivered product.
+**Mitigation Strategy:** Develop clear success criteria with the client and clearly establish features that must be included, should be included, could be included and won't be included. Clearly prioritising work that must completed in order for the client to accept the delivered product (See client email 3, project outline page).
 
 
 --
@@ -69,7 +69,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** high - very high
 
-**Mitigation Strategy:** Develop a shared resource location with useful learning materials, allowing for shared understanding of how to approach particular problems in unity. 
+**Mitigation Strategy:** Develop a shared resource location with useful learning materials, allowing for shared understanding of how to approach particular problems in unity (see centralised resource list). 
 
 --
 
@@ -81,7 +81,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Medium risk
 
-**Mitigation Strategy:** Decide on unity version before production begins and ensure compliance.
+**Mitigation Strategy:** Decide on unity version before production begins and ensure compliance (Unity version 6.3LTS(6000.3.9f1).
 
 --
 
@@ -93,7 +93,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Extreme Risk
 
-**Mitigation Strategy:** Implement a standard means of communication (discord) and ensure information is readily accessible and archived in a central location. Implementation of weekly meetings will also alleviate communication issues.
+**Mitigation Strategy:** Implement a standard means of communication (discord) and ensure information is readily accessible and archived in a central location. Implementation of weekly meetings will also alleviate communication issues and set weekly agendas (Tuesday, 6:30pm).
 
 --
 
