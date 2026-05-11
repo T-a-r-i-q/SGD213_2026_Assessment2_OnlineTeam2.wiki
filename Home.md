@@ -18,7 +18,7 @@ The handover date for the technical specifications document is listed as 10/05/2
 
 
 
-In the spirit of mario this project has been aptly named **"Project Brickbreaker"** (working title).
+In the spirit of mario this project has been aptly named **"Project Brickbreaker"**.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/26b42622-e24e-40b9-af62-1585dd293d4c" width="700" />
