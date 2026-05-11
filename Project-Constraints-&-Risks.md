@@ -81,7 +81,7 @@ For this, any risk identified with an Overall Assessment of Medium or above will
 
 **Overall assessment:** Medium risk
 
-**Mitigation Strategy:** Decide on unity version before production begins and ensure compliance (Unity version 6.3LTS(6000.3.9f1).
+**Mitigation Strategy:** Decide on unity version before production begins and ensure compliance (Unity version 6.3LTS(6000.3.10f1).
 
 --
 
