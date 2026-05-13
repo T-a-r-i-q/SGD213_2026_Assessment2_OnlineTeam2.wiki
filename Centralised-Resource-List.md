@@ -27,3 +27,5 @@ Inspired by Super Mario, referenced below.
 ## Additional material
 
 [Fast & Efficient Spawning with Object Pooling - Unity and C# - One Wheel Studio](https://www.youtube.com/watch?v=wGgeCki1vC8&t=667s)
+
+[UI components - Unity learn](https://learn.unity.com/tutorial/ui-components?version=4.x)
